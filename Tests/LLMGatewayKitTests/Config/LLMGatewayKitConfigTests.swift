@@ -4,7 +4,7 @@ import XCTest
 final class LLMGatewayKitConfigTests: XCTestCase {
     func test_initStoresProperties() {
         let config = LLMGatewayKitConfig(
-            baseURL: URL(string: "https://api.nometer.app")!,
+            baseURL: URL(string: "https://api.revuteams.com")!,
             entitlementID: "pro",
             appDisplayName: "SnapKei",
             companionAppNames: ["ConchTalk"],
